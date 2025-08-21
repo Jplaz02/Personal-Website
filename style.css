@@ -1,0 +1,264 @@
+@font-face {
+    font-family: Mokoto;
+    src: url(./fonts/mokoto/Mokoto\ Demo.ttf);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+}
+
+/* navigation bar */
+header {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5%;
+    z-index: 1000;
+    background: transparent;
+    text-shadow: 2px 2px #000000
+}
+
+nav>ul a {
+    color: white;
+    list-style: none;
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+}
+
+svg {
+    fill: white;
+}
+
+.github,
+.github path {
+    cursor: pointer;
+    height: 40px;
+    fill: white;
+}
+
+.logo a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    font-family: 'Mokoto';
+    font-weight: bold;
+    font-size: 25px;
+    margin: 0;
+}
+
+.nav_items {
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.nav_items ul {
+    padding: 0;
+    margin: 0;
+}
+
+.nav_items li {
+    display: inline-block;
+    padding: 0 15px;
+}
+
+/* hero section */
+#home {
+    background: #16161a;
+    color: white;
+    height: 100vh;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 100%;
+}
+
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image::after {
+    content: "";
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    width: 90%;
+    height: 85%;
+    background: rgba(0, 0, 0, 0.50);
+    filter: blur(5px);
+    transform: rotate(-10deg);
+    z-index: 1;
+}
+
+.my-image {
+    position: relative;
+    display: block;
+    z-index: 2;
+    height: 600px;
+}
+
+.hero-text {
+    margin: 0;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    font-weight: bolder;
+    margin: 0;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+.hero-text h3 {
+    font-size: 2rem;
+    color: #a6a6a6;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.download-btn {
+    background-color: transparent !important;
+    border: 2px solid white !important;
+}
+
+.download-btn,
+.about-btn {
+    border: 2px solid white;
+    background-color: #242629;
+    color: white;
+    border-radius: 6px;
+    padding: 0.6rem 2rem;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1rem;
+    margin: 0 8px;
+}
+
+
+/* about section */
+#about {
+    color: white;
+    height: 80vh;
+    background-color: #242629;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-container {
+    display: grid;
+    grid-template-columns: 500px 1fr;
+    grid-template-rows:1fr 1fr;
+    grid-template-areas: 
+        "about-image2 about-text"
+        "about-image2 about-education";
+}
+.about-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-row: span 2 ;
+}
+.my-image2{
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.about-text> h1, .education> h3 ,.education p{
+font-weight: bold;
+}
+
+
+/* On smaller screens, reduce the height */
+@media (max-width: 768px) {
+    .nav_items {
+        display: none;
+        /* Hide navigation items on smaller screens */
+    }
+    .container{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    .hero-image::after {
+
+        width: 90%;
+        height: 80%;
+    }
+
+    .my-image {
+        height: 500px;
+        padding-top: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 4rem;
+        font-weight: bolder;
+        margin: 0;
+    }
+
+    .hero-text h2 {
+        font-size: 3rem;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    .hero-text h3 {
+        font-size: 2rem;
+        color: #a6a6a6;
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    .hero-buttons {
+        margin-top: 20px;
+    }
+
+    .download-btn {
+        background-color: transparent !important;
+        border: 1px solid white !important;
+    }
+
+    .download-btn,
+    .about-btn {
+        border: 1px solid white;
+        background-color: #242629;
+        color: white;
+        border-radius: 5px;
+        padding: 1rem 1.5rem;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1.3rem;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .my-image {
+        display: none;
+        height: 200px;
+    }
+}
