@@ -159,7 +159,6 @@ svg {
     margin: 0 8px;
 }
 
-
 /* about section */
 #about {
     color: white;
@@ -170,12 +169,10 @@ svg {
     align-items: center;
 }
 .about-container {
+    padding: 0 5%;
     display: grid;
     grid-template-columns: 500px 1fr;
     grid-template-rows:1fr 1fr;
-    grid-template-areas: 
-        "about-image2 about-text"
-        "about-image2 about-education";
 }
 .about-image{
     display: flex;
@@ -190,7 +187,9 @@ svg {
 .about-text> h1, .education> h3 ,.education p{
 font-weight: bold;
 }
-
+.about-text .education{
+    width: 70%;
+}
 
 /* On smaller screens, reduce the height */
 @media (max-width: 768px) {
