@@ -168,41 +168,49 @@ svg {
     justify-content: center;
     align-items: center;
 }
+
 .about-container {
     padding: 0 5%;
     display: grid;
     grid-template-columns: 500px 1fr;
-    grid-template-rows:1fr 1fr;
+    grid-template-rows: 1fr 1fr;
 }
-.about-image{
+
+.about-image {
     display: flex;
     justify-content: center;
     align-items: center;
-    grid-row: span 2 ;
+    grid-row: span 2;
 }
-.my-image2{
+
+.my-image2 {
     border-radius: 50%;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
-.about-text> h1, .education> h3 ,.education p{
-font-weight: bold;
+
+.about-text>h1,
+.education>h3,
+.education p {
+    font-weight: bold;
 }
-.about-text .education{
-    width: 70%;
+
+.about-text .education {
+    width: 60%;
 }
 
 /* On smaller screens, reduce the height */
 @media (max-width: 768px) {
     .nav_items {
         display: none;
-        /* Hide navigation items on smaller screens */
     }
-    .container{
+
+    /* hero section */
+    .container {
         flex-direction: column-reverse;
         align-items: center;
     }
-    .hero-image::after {
 
+    .hero-image::after {
         width: 90%;
         height: 80%;
     }
@@ -251,6 +259,50 @@ font-weight: bold;
         text-align: center;
         text-decoration: none;
         font-size: 1.3rem;
+    }
+
+    /* about section */
+    #about {
+        color: white;
+        height: 80vh;
+        background-color: #242629;
+        display: flex;
+            
+        
+    }
+
+    .about-container {
+        padding: 0 5%;
+        display: grid;
+        grid-template-columns: 600px;
+        grid-template-rows: 200px;
+    }
+
+    .about-image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100px;
+    }
+
+    .my-image2 {
+        height: 200px;
+        border-radius: 50%;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .about-text>h1,
+    .education>h3,
+    .education p {
+        font-weight: bold;
+    }
+
+    .about-text .education {
+        width: 70%;
+    }
+
+    .about-text {
+        order: 0;
     }
 
 }
